@@ -18,10 +18,13 @@ This tutorial is written for students and researchers using a hosted WebURBS ins
 - Move models in and out of WebURBS as Excel or `.urbs` config files
 
 ```mermaid
-flowchart LR
-    A["1 Create project"] --> B["2 Add site + coordinates"] --> C["3 Configure demand"]
-    C --> D["4 Add processes + storage"] --> E["5 Simulate"] --> F["6 Read + compare results"]
-    F -. "Next scenario: duplicate the project, change one input, run again" .-> D
+flowchart TD
+    A["1. Create project"] --> B["2. Add site + coordinates"]
+    B --> C["3. Configure demand"]
+    C --> D["4. Add processes + storage"]
+    D --> E["5. Simulate"]
+    E --> F["6. Read + compare results"]
+    F -. "next scenario: duplicate, change one input" .-> D
 ```
 
 Steps 1 to 5 build one scenario; every further scenario is a copy with one input changed, read side by side in Compare Results.
