@@ -80,7 +80,7 @@ Inside a project the sidebar lists, in order: Global, Sites, Commodities, Demand
 
 In this exercise you size PV, a battery and a diesel backup for a small off-grid village, and let urbs pick the cheapest mix. Expect about 20 minutes plus solver time.
 
-**Shortcut:** to skip the build, download [`examples/village-microgrid.urbs`](examples/village-microgrid.urbs) from this repository and import it with **Create from Config** (section 8). The file holds the finished base case without its solar profile, so after importing, open **SupIm**, click **Query SupIm**, choose **Solar** and click **Query** once. Then continue with section 5.
+**Shortcut:** to skip the build, download [`examples/village-microgrid.urbs`](examples/village-microgrid.urbs) from this repository and import it with **Create from Config** (section 8). The file holds the finished base case without its solar profile, so after importing, open **SupIm**, click **Query SupIm**, choose **Solar** and click **Query** once. Wait until the chart shows a full year of data: the simulation fails with `('Village', 'Solar')` until it does. Then continue with section 5.
 
 Each page ends with a green next-step button (**Demand >>**, **Processes >>**, **Storage >>**, **Simulation >>**) that takes you to the next step in this order.
 
@@ -254,6 +254,7 @@ The preset processes, commodities, storage and demand profiles you see under **A
 | Run fails with an error | Solver or server problem | Open **Logs** (Advanced mode) and send them to whoever runs the instance |
 | Cannot sign in after registering | E-mail not verified, or not yet approved | Click the verification link; wait for admin approval |
 | "Simulation could not be started" with Server Error (500); SupIm page empty | Two solar profiles saved for one commodity, after clicking Query SupIm while the automatic download was still running | The page cannot delete the duplicate. Ask the instance admin to remove one profile, or start a fresh project and wait for the automatic download |
+| Fails at Building Pyomo model: `('Village', 'Solar')` (your site and commodity names) | No solar profile for that site, usually after importing a `.urbs` file such as the example project | Open **SupIm**, click **Query SupIm**, choose **Solar**, **Query** once, and wait for the chart before running again. "SupIm added" appears even if the download failed, so check the chart |
 | Fails at Running optimization: "Solver (gurobi) did not exit normally" | No usable Gurobi licence on the server | Configure simulation, choose GLPK, run again |
 | Latitude or longitude field stays empty | Decimal degrees typed into the degrees-minutes-seconds mask | Type the hemisphere letter then digits (S2354000000), or click the map |
 
