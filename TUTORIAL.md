@@ -254,6 +254,7 @@ The preset processes, commodities, storage and demand profiles you see under **A
 | Run fails with an error | Solver or server problem | Open **Logs** (Advanced mode) and send them to whoever runs the instance |
 | Cannot sign in after registering | E-mail not verified, or not yet approved | Click the verification link; wait for admin approval |
 | "Simulation could not be started" with Server Error (500); SupIm page empty | Two solar profiles saved for one commodity, after clicking Query SupIm while the automatic download was still running | The page cannot delete the duplicate. Ask the instance admin to remove one profile, or start a fresh project and wait for the automatic download |
+| Fails at Building Pyomo model: `'base_voltage'` | A transmission line with reactance above zero (DC power flow), which the optimizer cannot yet read; a fix has been proposed upstream | Set the line's reactance to 0 to use the transport model |
 | Fails at Building Pyomo model: `('Village', 'Solar')` (your site and commodity names) | No solar profile for that site, usually after importing a `.urbs` file such as the example project | Open **SupIm**, click **Query SupIm**, choose **Solar**, **Query** once, and wait for the chart before running again. "SupIm added" appears even if the download failed, so check the chart |
 | Fails at Running optimization: "Solver (gurobi) did not exit normally" | No usable Gurobi licence on the server | Configure simulation, choose GLPK, run again |
 | Latitude or longitude field stays empty | Decimal degrees typed into the degrees-minutes-seconds mask | Type the hemisphere letter then digits (S2354000000), or click the map |
@@ -266,7 +267,7 @@ The preset processes, commodities, storage and demand profiles you see under **A
 - [ ] **4. Cheaper batteries.** Halve the battery's investment cost. How much curtailment disappears?
 - [ ] **5. Wind.** Add **Wind park** and compare. Does a mix of wind and solar need less storage?
 - [ ] **6. Compare.** Open **Compare Results**, select all your projects, and explain the cost breakdown and LCOE differences in three sentences.
-- [ ] **7. Two villages.** Add a second site 20 km away with a different demand and connect the sites with an Elec transmission. Is it cheaper to share one PV plant?
+- [ ] **7. Two villages.** Add a second site 20 km away with a different demand and connect the sites with an Elec transmission. Set its reactance to 0: DC power flow (reactance above zero) does not work yet. Is it cheaper to share one PV plant?
 
 ## Sources
 
