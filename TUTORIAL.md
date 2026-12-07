@@ -80,6 +80,8 @@ Inside a project the sidebar lists, in order: Global, Sites, Commodities, Demand
 
 In this exercise you size PV, a battery and a diesel backup for a small off-grid village, and let urbs pick the cheapest mix. Expect about 20 minutes plus solver time.
 
+**Shortcut:** to skip the build, download [`examples/village-microgrid.urbs`](examples/village-microgrid.urbs) from this repository and import it with **Create from Config** (section 8). The file holds the finished base case without its solar profile, so after importing, open **SupIm**, click **Query SupIm**, choose **Solar** and click **Query** once. Then continue with section 5.
+
 Each page ends with a green next-step button (**Demand >>**, **Processes >>**, **Storage >>**, **Simulation >>**) that takes you to the next step in this order.
 
 ### Step 1: Create the project
@@ -234,7 +236,7 @@ Every project can leave WebURBS as a file and come back in, so you can share mod
 | Create from Config | Arrow on **Create Project** | A new project from a `.urbs` file, uploaded or pasted |
 | Load Default | Arrow on **Create Project** | A ready-made example, such as the single-year example model |
 
-**Tip for courses:** an instructor can hand out one `.urbs` file; each student imports it with **Create from Config** and starts from the same model.
+**Tip for courses:** an instructor can hand out one `.urbs` file; each student imports it with **Create from Config** and starts from the same model. The base case from section 4 is in this repository as [`examples/village-microgrid.urbs`](examples/village-microgrid.urbs). A `.urbs` file does not store the project description, so imported projects start with an empty one.
 
 The preset processes, commodities, storage and demand profiles you see under **Add Preset** come from the instance's default data. Whoever runs the instance can change them.
 

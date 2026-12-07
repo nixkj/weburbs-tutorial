@@ -16,6 +16,10 @@ Step-by-step tutorial for WebURBS, the web interface to TUM's urbs energy-system
 8. [Importing and exporting](TUTORIAL.md#8-importing-exporting-and-reusing-projects): Excel and `.urbs` files, duplicates and example projects
 9. [Troubleshooting and exercises](TUTORIAL.md#9-troubleshooting-and-exercises): common errors and their fixes, plus seven exercises
 
+## Example project
+
+[`examples/village-microgrid.urbs`](examples/village-microgrid.urbs) is the finished base case from the walkthrough: one site near Polokwane, 40 households, PV, a diesel generator and a lithium-ion battery, built with the standard WebURBS presets. Import it with **Create from Config**, then click **Query SupIm** → **Solar** once to fetch the solar profile for the site (it is left out of the file).
+
 ## Who it is for
 
 Students and researchers using a hosted WebURBS instance. You need an account on an instance, but no Python or urbs installation. The walkthrough takes about 20 minutes plus solver time.
