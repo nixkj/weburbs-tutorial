@@ -263,7 +263,7 @@ The preset processes, commodities, storage and demand profiles you see under **A
 
 - [ ] **1. Base case.** Build and run the microgrid from section 4. Record total cost, PV and battery capacity, curtailed energy and whether the slack plant ran.
 - [ ] **2. Realistic diesel.** Duplicate the project and set the diesel generator's variable cost to about 300 €/MWh. Does diesel enter the mix, and how do PV and battery sizes change?
-- [ ] **3. CO2 cap.** Duplicate the project from exercise 2, set the **CO2 Limit** on **Global** to half its emissions, and run. What does the cap cost per tonne avoided?
+- [ ] **3. CO2 cap.** Duplicate the project from exercise 2, set the **CO2 Limit** on **Global** to half its emissions, and run. Compared with exercise 2, how much does total cost rise, and how many tonnes of CO2 are saved? Divide the first by the second to get the cost of each tonne avoided (€/t).
 - [ ] **4. Cheaper batteries.** Halve the battery's investment cost. How much curtailment disappears?
 - [ ] **5. Wind.** Add **Wind park** and compare. Does a mix of wind and solar need less storage?
 - [ ] **6. Compare.** Open **Compare Results**, select all your projects, and explain the cost breakdown and LCOE differences in three sentences.
